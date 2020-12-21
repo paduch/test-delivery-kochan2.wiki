@@ -2,7 +2,7 @@
 
 Environment|Branch|Commit|Date of Deployment
 --- | --- | --- | ---
-databox | develop | 87979csd babab | 27.02.2020
+databox| master | - 56d979c test auf tabelle | '21.12.2020'
 git | maszet | 87979csd babab | 27.02.2020
 
 DATABOX: master (- c29f4cc branch noch mit rein)
